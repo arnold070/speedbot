@@ -26,4 +26,4 @@ This is a simple Discord selfbot that logs when members join servers you're in.
 - Make sure your token is kept secret!
 
 
-**With love by faiz4sure ❤️**
+**With love by Arnold ❤️**
