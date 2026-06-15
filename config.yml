@@ -1,0 +1,14 @@
+# Your Discord user token (get from developer tools in browser)
+token: ""
+
+# Webhook URL for logging (recommended, less rate limits)
+webhook: ""
+
+# Channel ID for logging (optional, may hit rate limits)
+channel_id: ""
+
+
+################################################
+#  Made With love by faiz4sure ❤️
+#  https://github.com/faiz4sure
+################################################
